@@ -1,0 +1,6 @@
+{
+  "name": "SecurePrint Hub",
+  "description": "Print Securely. Share Privately. Secure temporary file transmission platform for local print shops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

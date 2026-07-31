@@ -23,6 +23,15 @@ SecurePrint is a full-stack web application designed to provide a secure and eff
 The frontend is developed using **React**, while the backend is powered by **Django REST Framework**, providing REST APIs for seamless communication. The application ensures that sensitive documents are accessible only to authorized users and print shop administrators.
 
 ---
+🌐 Live Demo
+
+🚀 Try SecurePrint online:
+
+https://secureprint-direct-917359321965.asia-southeast1.run.app
+
+No installation is required. Simply open the link in your browser to explore the application.
+
+---
 
 ## ✨ Features
 
